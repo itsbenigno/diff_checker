@@ -6,6 +6,8 @@ A minimal, native macOS plain-text diff & merge utility built from scratch with 
 ![Swift 6](https://img.shields.io/badge/Swift-6.0-F05138?logo=swift&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
+![DiffChecker for macOS](assets/screenshot.png)
+
 ---
 
 ## Download (Ready to Use — No Compilation Needed)
