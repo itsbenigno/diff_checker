@@ -3,4 +3,9 @@
 .swiftpm/
 *.xcodeproj
 xcuserdata/
+DerivedData/
 dist/
+*.app
+*.dmg
+*.zip
+*.dSYM/
